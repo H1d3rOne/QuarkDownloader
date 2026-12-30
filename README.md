@@ -27,9 +27,14 @@
 | 方式 | 说明 |
 |------|------|
 | IDM | 通过 IDM 浏览器扩展拦截下载 |
-| Motrix | 通过 Motrix RPC 或协议调用 |
+| Motrix | 唤起 Motrix 后通过 RPC 提交下载任务 |
 | aria2 | 生成 aria2c 命令复制到剪贴板 |
 | cURL | 生成 curl 命令复制到剪贴板 |
+
+使用 Motrix 时，在下载助手的「设置」中填写 Motrix RPC 地址。默认地址为
+`http://127.0.0.1:16800/jsonrpc`，端口应与 Motrix 的设置一致。如果 Motrix
+配置了 RPC 密钥，请填写密钥原值，脚本会自动加上 `token:` 前缀。
+点击「发送到 Motrix」后，如果浏览器弹出确认框，请允许打开 Motrix。
 
 ## 下载模式
 
